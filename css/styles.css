@@ -1869,10 +1869,6 @@ a:hover {
     color: var(--color-gold);
 }
 
-.placeholder-rera {
-    text-decoration: underline dotted;
-}
-
 .footer-bottom {
     text-align: left;
     padding-top: 1.5rem;
